@@ -31,7 +31,7 @@ A music player for the Mac that works fully offline. It plays the music files on
 
 Needs a Mac with Apple Silicon (M1 or later) and macOS 12 or newer. Intel Macs are not supported.
 
-**Updating:** quit the app and replace it with the new one. Your library, playlists and settings are kept: they live in `~/Library/Application Support/io.github.smoogi.musicplayer.mac`, outside the app.
+**Updating:** from version 1.9.26 on, open Settings > App updates, press Check for updates, then Install and restart: the app downloads the new version from this page, checks it and replaces itself. You can also quit the app and replace it with the new one by hand. Your library, playlists and settings are kept: they live in `~/Library/Application Support/io.github.smoogi.musicplayer.mac`, outside the app.
 
 ## Privacy
 
